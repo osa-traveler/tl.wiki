@@ -8,5 +8,7 @@ It is in development.
 !env
 
 tl is made with c#.
+
 The Client uses wpf so that it runs only on windows.
+
 The Server can run on Mono.
