@@ -6,6 +6,11 @@ It is in development.
 
 ![a sample image](https://github.com/osa-traveler/tl/blob/master/wiki/tl_sample.png)
 
+#Goal
+
+* Ultra simple and easy to use
+* very light
+* make the team have fun
 
 #Development
 
